@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/kawaiipantsu/thugsred-wardrive-apk/main/assets/banner.png" alt="THUGS Wardrive" width="100%"></p>
+
 # THUGS Wardrive — documentation
 
 A simple **WiFi + Bluetooth wardriving app for Android 15+**. Scan for WiFi

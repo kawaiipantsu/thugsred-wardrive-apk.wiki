@@ -1,25 +1,25 @@
 # Screenshots
 
-Generated from the real Jetpack Compose UI on the JVM — no emulator, no device —
-with [Robolectric](https://robolectric.org) + [Roborazzi](https://github.com/takahirom/roborazzi),
-fed sample data from `app/src/test/java/red/thugs/wardrive/screenshots/Fakes.kt`.
+Rendered from the real Jetpack Compose UI on the JVM (Robolectric + Roborazzi)
+with sample data — regenerate with `./gradlew :app:recordRoborazziDebug`.
 
-| File | Screen |
-|---|---|
-| `list.png` | Live session list, streaming (LIVE strip, populated footer) |
-| `map.png` | Offline map — scanned points + driving path |
-| `list_empty.png` | Scanning, waiting for the first GPS fix |
-| `about.png` | About page (project overview + optimise-your-phone checklist) |
+## List
+![List](https://raw.githubusercontent.com/kawaiipantsu/thugsred-wardrive-apk/main/docs/screenshots/list.png)
 
-See `contrib/publish-wiki.sh` to mirror these pages to the GitHub Wiki.
+## Map
+![Map](https://raw.githubusercontent.com/kawaiipantsu/thugsred-wardrive-apk/main/docs/screenshots/map.png)
 
-Regenerate screenshots after a UI change:
+## Stats
+![Stats](https://raw.githubusercontent.com/kawaiipantsu/thugsred-wardrive-apk/main/docs/screenshots/stats.png)
 
-```bash
-./gradlew :app:recordRoborazziDebug     # rewrite these PNGs
-./gradlew :app:verifyRoborazziDebug     # CI-style: fail if the UI changed
-```
+## Scope
+![Scope](https://raw.githubusercontent.com/kawaiipantsu/thugsred-wardrive-apk/main/docs/screenshots/scope.png)
 
-Test: `app/src/test/java/red/thugs/wardrive/screenshots/ScreenshotTest.kt`. It
-renders `WardriveScaffold` / `AboutScreen` directly, so it needs no `MainViewModel`
-or Android services.
+## First-run onboarding
+![Onboarding](https://raw.githubusercontent.com/kawaiipantsu/thugsred-wardrive-apk/main/docs/screenshots/onboarding.png)
+
+## Scanning (empty state)
+![Scanning](https://raw.githubusercontent.com/kawaiipantsu/thugsred-wardrive-apk/main/docs/screenshots/list_empty.png)
+
+## About
+![About](https://raw.githubusercontent.com/kawaiipantsu/thugsred-wardrive-apk/main/docs/screenshots/about.png)
